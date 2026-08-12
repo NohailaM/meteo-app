@@ -1,16 +1,54 @@
-# React + Vite
+# 🌤️ Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive weather application built with React and Vite.
 
-Currently, two official plugins are available:
+The application allows users to search for a city and view current weather information, weather details, and forecasts.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🔎 Search for any city
+- 🌡️ Current temperature
+- 🌤️ Weather condition and weather icon
+- 🌡️ Minimum and maximum temperature
+- 💧 Humidity
+- 💨 Wind speed
+- 👁️ Visibility
+- 🤍 Feels-like temperature
+- 📅 Day / Week forecast toggle
+- 🎨 Dynamic weather backgrounds
+- 📱 Fully responsive design
+- 🌧️ Different weather conditions such as rain, snow, clouds and thunderstorms
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- JavaScript
+- CSS
+- React Icons
+- OpenWeather API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📁 Project Structure
+
+```text
+src/
+├── Components/
+│   ├── CurrentWeather/
+│   ├── Forecast/
+│   ├── SearchBar/
+│   └── Toggle/
+│
+├── services/
+│   └── weatherApi.js
+│
+├── App.jsx
+├── App.css
+└── main.jsx
+
+public/
+└── weather/
+    ├── clear.jpg
+    ├── clouds.jpg
+    ├── rain.jpg
+    ├── snow.jpg
+    └── thunderstorm.jpg
