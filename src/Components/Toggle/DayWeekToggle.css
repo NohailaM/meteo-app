@@ -1,0 +1,83 @@
+.toggle-container {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+
+    margin-top: 55px;
+    margin-bottom: 35px;
+}
+
+.toggle-container span {
+    color: rgba(255, 255, 255, 0.55);
+
+    font-size: 14px;
+
+    font-weight: 400;
+
+    transition: 0.3s ease;
+}
+
+.toggle-container span.active {
+    color: white;
+
+    font-weight: 600;
+}
+
+
+/* =========================
+   TOGGLE
+========================= */
+
+.toggle {
+    width: 72px;
+    height: 34px;
+
+    background: #151f44;
+
+    border: 1px solid rgba(255, 255, 255, 0.10);
+
+    border-radius: 30px;
+
+    position: relative;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.20);
+}
+
+
+/* =========================
+   CIRCLE
+========================= */
+
+.circle {
+    width: 28px;
+    height: 28px;
+
+    background: #6f6cff;
+
+    border-radius: 50%;
+
+    position: absolute;
+
+    top: 2px;
+    left: 3px;
+
+    box-shadow:
+        0 3px 10px rgba(111, 108, 255, 0.45);
+
+    transition: transform 0.3s ease;
+}
+
+
+/* =========================
+   WEEK ACTIVE
+========================= */
+
+.toggle.week-active .circle {
+    transform: translateX(38px);
+}

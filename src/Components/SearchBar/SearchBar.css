@@ -1,0 +1,150 @@
+/* =========================
+   SEARCH BAR
+========================= */
+
+.search-bar {
+    width: 90%;
+    max-width: 500px;
+
+    margin: 25px auto 0;
+
+    display: flex;
+    align-items: center;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    border-radius: 30px;
+
+    padding: 7px 8px 7px 18px;
+
+    box-sizing: border-box;
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+.search-bar input {
+    flex: 1;
+
+    min-width: 0;
+
+    height: 42px;
+
+    margin-left: 15px;
+
+    background: transparent;
+
+    border: none;
+
+    outline: none;
+
+    color: white;
+
+    font-size: 16px;
+}
+
+
+.search-bar input::placeholder {
+    color: #c7d0f5;
+}
+
+
+/* =========================
+   SEARCH BUTTON
+========================= */
+
+.search-button {
+    width: 42px;
+    height: 42px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #6f6cff;
+
+    color: white;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 15px rgba(111, 108, 255, 0.35);
+
+    transition: 0.25s ease;
+}
+
+
+.search-button:hover {
+    background: #807dff;
+
+    transform: scale(1.05);
+}
+
+
+.search-button:active {
+    transform: scale(0.94);
+}
+
+
+/* =========================
+   SEARCH ICON
+========================= */
+
+.search-icon {
+    color: #ffffff;
+
+    font-size: 22px;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .search-bar {
+        width: 92%;
+
+        margin-top: 20px;
+
+        padding: 6px 7px 6px 15px;
+    }
+
+    .search-bar input {
+        font-size: 14px;
+
+        margin-left: 10px;
+    }
+
+    .search-button {
+        width: 38px;
+        height: 38px;
+
+        font-size: 18px;
+    }
+
+    .search-icon {
+        font-size: 20px;
+    }
+}

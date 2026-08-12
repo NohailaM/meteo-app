@@ -1,0 +1,109 @@
+/* App */
+
+body{
+    margin:0;
+    
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+
+
+    background:linear-gradient(
+        180deg,
+        #09142b 0%,
+        #14244d 45%,
+        #22386b 100%
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+}
+
+.app{
+
+    width:390px;
+    min-height:844px;
+
+    padding:25px;
+
+    border-radius:35px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(25px);
+
+    overflow:hidden;
+
+    position:relative;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.45);
+
+}
+/* =========================
+   LOADING
+========================= */
+
+.loading {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    color: white;
+
+    background: #101936;
+
+    padding: 20px;
+}
+
+.loading h1 {
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.loading h2 {
+    font-size: 22px;
+    font-weight: 500;
+
+    margin-bottom: 8px;
+}
+
+.loading p {
+    color: rgba(255, 255, 255, 0.65);
+}
+
+
+/* =========================
+   SMALL LOADING
+========================= */
+
+.small-loading {
+    position: fixed;
+
+    bottom: 20px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    padding: 9px 18px;
+
+    border-radius: 20px;
+
+    background: rgba(21, 31, 68, 0.85);
+
+    color: white;
+
+    font-size: 13px;
+
+    backdrop-filter: blur(12px);
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.20);
+}

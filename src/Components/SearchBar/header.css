@@ -1,0 +1,21 @@
+.header {
+  width: 90%;
+  max-width: 400px;
+
+  display: flex;
+  align-items: center;
+
+  margin-bottom: 25px;
+}
+
+.back-icon {
+  color: rgb(14, 13, 13);
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.header h2 {
+  color: rgb(15, 15, 15);
+  font-size: 28px;
+  margin-left: 15px;
+}
