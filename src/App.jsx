@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import "./app.css";
+import "./App.css";
 
 import CurrentWeather from "./Components/CurrentWeather/CurrentWeather";
 import WeatherDetails from "./Components/CurrentWeather/WeatherDetails";
