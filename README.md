@@ -1,54 +1,29 @@
-# 🌤️ Weather App
+## 📸 Screenshots
 
-A responsive weather application built with React and Vite.
+### 🖥️ Desktop
 
-The application allows users to search for a city and view current weather information, weather details, and forecasts.
+#### Desktop 1
+![Weather App Desktop 1](public/screenshots/desktop1.png)
 
-## ✨ Features
+#### Desktop 2
+![Weather App Desktop 2](public/screenshots/desktop2.png)
 
-- 🔎 Search for any city
-- 🌡️ Current temperature
-- 🌤️ Weather condition and weather icon
-- 🌡️ Minimum and maximum temperature
-- 💧 Humidity
-- 💨 Wind speed
-- 👁️ Visibility
-- 🤍 Feels-like temperature
-- 📅 Day / Week forecast toggle
-- 🎨 Dynamic weather backgrounds
-- 📱 Fully responsive design
-- 🌧️ Different weather conditions such as rain, snow, clouds and thunderstorms
+---
 
-## 🛠️ Technologies
+### 📱 Mobile — Top
 
-- React
-- Vite
-- JavaScript
-- CSS
-- React Icons
-- OpenWeather API
+#### Mobile Top 1
+![Weather App Mobile Top 1](public/screenshots/mobile-top1.jpg)
 
-## 📁 Project Structure
+#### Mobile Top 2
+![Weather App Mobile Top 2](public/screenshots/mobile-top2.jpg)
 
-```text
-src/
-├── Components/
-│   ├── CurrentWeather/
-│   ├── Forecast/
-│   ├── SearchBar/
-│   └── Toggle/
-│
-├── services/
-│   └── weatherApi.js
-│
-├── App.jsx
-├── App.css
-└── main.jsx
+---
 
-public/
-└── weather/
-    ├── clear.jpg
-    ├── clouds.jpg
-    ├── rain.jpg
-    ├── snow.jpg
-    └── thunderstorm.jpg
+### 📱 Mobile — Bottom
+
+#### Mobile Bottom 1
+![Weather App Mobile Bottom 1](public/screenshots/mobile-bottom1.jpg)
+
+#### Mobile Bottom 2
+![Weather App Mobile Bottom 2](public/screenshots/mobile-bottom2.jpg)
