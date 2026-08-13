@@ -10,20 +10,17 @@
 
 ---
 
-### 📱 Mobile — Top
+### 📱 Mobile — 
 
-#### Mobile Top 1
-![Weather App Mobile Top 1](public/screenshots/mobile-top1.jpg)
+#### Mobile 1
+![Weather App Mobile Top 1](public/screenshots/mobile-top1.jpeg)
 
-#### Mobile Top 2
-![Weather App Mobile Top 2](public/screenshots/mobile-top2.jpg)
+![Weather App Mobile Bottom 1](public/screenshots/mobile-bottom1.jpeg)
 
 ---
 
-### 📱 Mobile — Bottom
+#### Mobile 2
 
-#### Mobile Bottom 1
-![Weather App Mobile Bottom 1](public/screenshots/mobile-bottom1.jpg)
+![Weather App Mobile Top 2](public/screenshots/mobile-top2.jpeg)
+![Weather App Mobile Bottom 2](public/screenshots/mobile-bottom2.jpeg)
 
-#### Mobile Bottom 2
-![Weather App Mobile Bottom 2](public/screenshots/mobile-bottom2.jpg)
